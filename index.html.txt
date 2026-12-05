@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StrongHouse Metals and Auto Salvage | Metal Recycling & Auto Salvage</title>
+<meta name="description" content="Mobile metal recycling and auto salvage. We come to you for scrap metal, abandoned vehicles and titled vehicles. 16 years in business. Call for a pickup.">
+<meta name="theme-color" content="#14171a">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"AutoWrecker","name":"StrongHouse Metals and Auto Salvage","description":"Mobile metal recycling and auto salvage.","telephone":"505-451-9011","email":"stronghouseco777@gmail.com","areaServed":"East Mountains and surrounding areas"}
+</script>
+<style>
+:root{--ink:#14171a;--steel:#232a31;--slate:#5b6772;--mist:#eef1f3;--white:#fff;--amber:#f5a300;--amber-d:#d98c00;--r:10px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);line-height:1.65;background:var(--white);-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Arial Black",Impact,Arial,sans-serif;line-height:1.15;letter-spacing:-.01em}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+/* NAV */
+nav{position:sticky;top:0;z-index:50;background:rgba(20,23,26,.96);backdrop-filter:blur(6px);border-bottom:3px solid var(--amber)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{color:#fff;text-decoration:none;font-family:"Arial Black",Impact,sans-serif;font-size:1.15rem;letter-spacing:.06em;display:flex;align-items:center;gap:10px}
+.logo svg{width:30px;height:30px}
+.logo span{color:var(--amber)}
+.logoimg{height:48px;width:auto;display:block;background:#fff;border-radius:8px;padding:3px 10px}
+.links{display:flex;align-items:center;gap:26px}
+.links a{color:#cfd6dc;text-decoration:none;font-size:.95rem;font-weight:600}
+.links a:hover{color:#fff}
+.btn{display:inline-block;background:var(--amber);color:var(--ink)!important;padding:13px 26px;border-radius:var(--r);font-weight:800;text-decoration:none;border:0;cursor:pointer;font-size:1rem;transition:.2s}
+.btn:hover{background:var(--amber-d);transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:#fff!important;border:2px solid #ffffff55}
+.btn.ghost:hover{background:#ffffff18;border-color:#fff}
+.menu{display:none;background:none;border:0;color:#fff;font-size:1.8rem;cursor:pointer}
+/* HERO */
+.hero{position:relative;color:#fff;padding:120px 0 110px;background:
+ radial-gradient(900px 400px at 85% 10%,#f5a30030,transparent 60%),
+ repeating-linear-gradient(135deg,#ffffff06 0 2px,transparent 2px 22px),
+ linear-gradient(160deg,#14171a,#232a31 70%,#2d363e)}
+.hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:10px;background:repeating-linear-gradient(-45deg,var(--amber) 0 18px,var(--ink) 18px 36px)}
+.tag{display:inline-block;background:#f5a30022;color:var(--amber);border:1px solid #f5a30066;padding:6px 14px;border-radius:99px;font-size:.8rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;margin-bottom:22px}
+.hero h1{font-size:clamp(2.3rem,6vw,4.1rem);max-width:760px;margin-bottom:22px}
+.hero h1 em{font-style:normal;color:var(--amber)}
+.hero p{font-size:1.2rem;color:#cfd6dc;max-width:600px;margin-bottom:34px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+/* TRUST BAR */
+.trust{background:var(--mist);padding:26px 0}
+.trust .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;text-align:center}
+.trust b{display:block;font-family:"Arial Black",Impact,sans-serif;font-size:1.7rem;color:var(--ink)}
+.trust span{color:var(--slate);font-size:.9rem;font-weight:600}
+/* SECTIONS */
+section{padding:84px 0}
+.eyebrow{color:var(--amber-d);font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;margin-bottom:10px}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:16px}
+.lead{color:var(--slate);font-size:1.12rem;max-width:660px;margin-bottom:46px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
+.card{background:#fff;border:1px solid #dfe4e8;border-radius:var(--r);padding:30px;transition:.25s;position:relative;overflow:hidden}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 34px #14171a1f;border-color:var(--amber)}
+.card:before{content:"";position:absolute;left:0;top:0;width:100%;height:4px;background:var(--amber)}
+.icon{width:52px;height:52px;border-radius:12px;background:var(--ink);display:grid;place-items:center;margin-bottom:18px}
+.icon svg{width:28px;height:28px;stroke:var(--amber);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:1.15rem;margin-bottom:10px}
+.card p{color:var(--slate);font-size:.98rem}
+.dark{background:var(--ink);color:#fff}
+.dark .lead{color:#aab4bd}
+/* STEPS */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:26px}
+.step{counter-increment:s;padding:28px;border:1px solid #ffffff22;border-radius:var(--r);background:#ffffff08}
+.step:before{content:counter(s);display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--amber);color:var(--ink);font-family:"Arial Black",sans-serif;font-size:1.3rem;margin-bottom:16px}
+.step h3{margin-bottom:8px;font-size:1.15rem}
+.step p{color:#aab4bd}
+/* SPLIT */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.panel{background:linear-gradient(150deg,var(--steel),var(--ink));border-radius:14px;padding:40px;color:#fff;border-left:6px solid var(--amber)}
+.panel h3{font-size:1.4rem;margin-bottom:14px}
+.panel p{color:#cfd6dc}
+.ticks{list-style:none;margin-top:20px}
+.ticks li{padding:8px 0 8px 34px;position:relative;font-weight:600}
+.ticks li:before{content:"";position:absolute;left:0;top:13px;width:20px;height:20px;border-radius:50%;background:var(--amber)}
+.ticks li:after{content:"";position:absolute;left:7px;top:17px;width:5px;height:9px;border:solid var(--ink);border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.chips span{background:var(--mist);padding:9px 16px;border-radius:99px;font-weight:700;font-size:.92rem}
+/* FAQ */
+.faq{max-width:780px}
+details{border-bottom:1px solid #dfe4e8;padding:20px 4px}
+summary{cursor:pointer;font-weight:800;font-size:1.08rem;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--amber-d);font-size:1.5rem;line-height:1}
+details[open] summary:after{content:"–"}
+details p{margin-top:12px;color:var(--slate)}
+/* CONTACT */
+.contact{background:var(--mist)}
+.cgrid{display:grid;grid-template-columns:1fr 1.15fr;gap:48px}
+.info p{margin-bottom:16px;color:var(--slate)}
+.info strong{display:block;color:var(--ink);font-size:.82rem;letter-spacing:.1em;text-transform:uppercase}
+.info a{font-size:1.3rem;font-weight:800;text-decoration:none;color:var(--ink)}
+form{background:#fff;padding:34px;border-radius:14px;box-shadow:0 10px 36px #14171a18}
+label{display:block;font-weight:700;font-size:.9rem;margin:0 0 6px}
+input,select,textarea{width:100%;padding:13px 14px;border:1.5px solid #cfd6dc;border-radius:8px;font:inherit;margin-bottom:18px;background:#fff}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--amber);box-shadow:0 0 0 3px #f5a30033}
+textarea{min-height:110px;resize:vertical}
+form .btn{width:100%;padding:16px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+/* FOOTER */
+footer{background:#0d0f11;color:#8d98a2;padding:34px 0;font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+/* MOBILE CALL BAR */
+.callbar{display:none}
+@media(max-width:820px){
+ .links{display:none;position:absolute;top:68px;left:0;right:0;background:var(--ink);flex-direction:column;padding:22px;gap:18px;border-bottom:3px solid var(--amber)}
+ .links.open{display:flex}
+ .menu{display:block}
+ .split,.cgrid{grid-template-columns:1fr;gap:34px}
+ .row{grid-template-columns:1fr}
+ .hero{padding:80px 0 80px}
+ section{padding:60px 0}
+ .callbar{display:block;position:fixed;bottom:0;left:0;right:0;z-index:60;background:var(--amber);text-align:center;padding:15px;font-weight:900;text-decoration:none;color:var(--ink)}
+ body{padding-bottom:54px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+ <div class="wrap">
+  <a class="logo" href="#top">
+   <img class="logoimg" src="logo.png" alt="StrongHouse Metals and Auto Salvage">
+   <!-- logo image above -->
+  </a>
+  <button class="menu" aria-label="Menu" onclick="document.querySelector('.links').classList.toggle('open')">&#9776;</button>
+  <div class="links" onclick="this.classList.remove('open')">
+   <a href="#services">Services</a>
+   <a href="#how">How It Works</a>
+   <a href="#vehicles">Vehicles</a>
+   <a href="#faq">FAQ</a>
+   <a class="btn" href="#contact">Get a Quote</a>
+  </div>
+ </div>
+</nav>
+
+<header class="hero" id="top">
+ <div class="wrap">
+  <div class="tag">Metal Recycling &amp; Auto Salvage</div>
+  <h1>We come to you. <em>We take it from there.</em></h1>
+  <p>Mobile metal recycling and auto salvage for property owners, businesses, auto shops and thrift stores. Sixteen years of getting the heavy, messy jobs done right.</p>
+  <div class="cta">
+   <a class="btn" href="#contact">Request a Pickup</a>
+   <a class="btn ghost" href="tel:+15054519011">Call 505-451-9011</a>
+  </div>
+ </div>
+</header>
+
+<div class="trust">
+ <div class="wrap">
+  <div><b>16 Years</b><span>In business</span></div>
+  <div><b>On-Site</b><span>Mobile trucks &amp; trailers</span></div>
+  <div><b>All Metals</b><span>Ferrous &amp; non-ferrous</span></div>
+  <div><b>Vehicles</b><span>Abandoned, no title, any condition</span></div>
+ </div>
+</div>
+
+<section id="services">
+ <div class="wrap">
+  <div class="eyebrow">What we do</div>
+  <h2>One call clears it out.</h2>
+  <p class="lead">Our crew and equipment arrive at your location, load, process and haul away, so you do not have to move a thing.</p>
+  <div class="grid">
+   <div class="card">
+    <div class="icon"><svg viewBox="0 0 24 24"><rect x="1" y="7" width="14" height="10"/><path d="M15 10h4l4 4v3h-8z"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg></div>
+    <h3>Mobile Metal Recycling</h3>
+    <p>Think junk removal built for metal. We bring the trucks, trailers and an operator to handle material right where it sits.</p>
+   </div>
+   <div class="card">
+    <div class="icon"><svg viewBox="0 0 24 24"><path d="M3 18h18M5 18V9l7-5 7 5v9"/><path d="M9 18v-5h6v5"/></svg></div>
+    <h3>Scrap Metal Processing</h3>
+    <p>Steel and iron, plus copper, aluminum, brass and other non-ferrous metals, sorted and processed for recycling.</p>
+   </div>
+   <div class="card">
+    <div class="icon"><svg viewBox="0 0 24 24"><path d="M3 15l2-6h14l2 6v4H3z"/><circle cx="7.5" cy="17" r="1.5"/><circle cx="16.5" cy="17" r="1.5"/></svg></div>
+    <h3>Auto Salvage</h3>
+    <p>Abandoned vehicles — title or no title, any condition — and wrecks removed from your lot or property and put to use.</p>
+   </div>
+   <div class="card">
+    <div class="icon"><svg viewBox="0 0 24 24"><path d="M4 21V8l8-5 8 5v13"/><path d="M4 21h16M9 21v-6h6v6"/></svg></div>
+    <h3>Business Contracts</h3>
+    <p>Regular pickups for auto shops, thrift stores and other businesses that generate scrap every week.</p>
+   </div>
+   <div class="card">
+    <div class="icon"><svg viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4a3 3 0 0 1 6 0"/><path d="M9 12l2 2 4-4"/></svg></div>
+    <h3>REO &amp; Zoning Property Clean-Up</h3>
+    <p>Bank-owned (REO) properties and zoning-violation cleanups. We clear the vehicles, scrap metal, and debris off a property so it passes inspection.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="dark" id="how">
+ <div class="wrap">
+  <div class="eyebrow">How it works</div>
+  <h2>Simple from start to finish.</h2>
+  <p class="lead">No hauling it yourself, no hunting for a yard that will take it.</p>
+  <div class="steps">
+   <div class="step"><h3>Tell us what you have</h3><p>Call or send the quote form with a quick description and your location. Photos help.</p></div>
+   <div class="step"><h3>We schedule a visit</h3><p>We confirm the details and send a truck to your property or business.</p></div>
+   <div class="step"><h3>We load and haul</h3><p>Our operator handles the material on the truck and trailer. You get your space back.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="vehicles">
+ <div class="wrap split">
+  <div>
+   <div class="eyebrow">Vehicles &amp; salvage</div>
+   <h2>Abandoned car? Old truck? We know the process.</h2>
+   <p class="lead" style="margin-bottom:10px">Abandoned, no title, titled, any condition — that's what we're known for. Sixteen years of experience means we know how to handle them properly.</p>
+   <div class="chips"><span>Abandoned vehicles</span><span>Titled vehicles</span><span>No title</span><span>Any condition</span><span>Wrecks</span><span>Non-running cars</span><span>Trucks &amp; vans</span></div>
+  </div>
+  <div class="panel">
+   <h3>Who we help</h3>
+   <p>Anyone with metal or vehicles taking up space.</p>
+   <ul class="ticks">
+    <li>Property owners and landlords</li>
+    <li>Businesses and warehouses</li>
+    <li>Auto repair shops</li>
+    <li>Thrift stores</li>
+    <li>Job sites and contractors</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section class="dark" style="padding:64px 0">
+ <div class="wrap" style="text-align:center">
+  <h2>Have a pile, a lot or a vehicle in the way?</h2>
+  <p class="lead" style="margin:0 auto 26px">Tell us what you have. We will tell you how we can help.</p>
+  <a class="btn" href="#contact">Get a Free Quote</a>
+ </div>
+</section>
+
+<section id="faq">
+ <div class="wrap">
+  <div class="eyebrow">Questions</div>
+  <h2>Good to know.</h2>
+  <div class="faq" style="margin-top:24px">
+   <details><summary>What kinds of metal do you take?</summary><p>Ferrous metals like steel and iron, and non-ferrous metals like copper, aluminum and brass. If you are unsure, just ask.</p></details>
+   <details><summary>Do you take vehicles that do not run?</summary><p>Yes. Abandoned, no title, titled, any condition — that's what we're known for. Call us with the details of the vehicle.</p></details>
+   <details><summary>Do I have to bring the material to you?</summary><p>No. We are a mobile service. Our trucks and trailers come to you.</p></details>
+   <details><summary>Do you work with businesses?</summary><p>Yes. We have ongoing contracts with auto shops and thrift stores, and we can set up regular pickups for yours.</p></details>
+   <details><summary>Where do you operate?</summary><p>We serve the East Mountains and surrounding areas. Call to confirm we cover your location.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="wrap cgrid">
+  <div class="info">
+   <div class="eyebrow">Contact</div>
+   <h2>Let's get it moved.</h2>
+   <p>Fill out the form or call us directly. We reply fast.</p>
+   <p><strong>Phone</strong><a href="tel:+15054519011">505-451-9011</a></p>
+   <p><strong>Email</strong><a href="mailto:stronghouseco777@gmail.com" style="font-size:1.1rem">stronghouseco777@gmail.com</a></p>
+   <p><strong>Service area</strong>East Mountains and surrounding areas</p>
+   <div style="margin-top:26px;display:flex;align-items:center;gap:18px">
+    <img src="qr.png" alt="QR code for StrongHouse Metals and Auto Salvage" style="width:130px;height:130px;border-radius:10px;border:1px solid #dfe4e8;background:#fff">
+    <!-- qr code only -->
+   </div>
+  </div>
+  <form name="quote" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+   <input type="hidden" name="form-name" value="quote">
+   <p style="display:none"><label>Leave blank <input name="bot-field"></label></p>
+   <div class="row">
+    <div><label for="n">Name</label><input id="n" name="name" required></div>
+    <div><label for="p">Phone</label><input id="p" name="phone" type="tel" required></div>
+   </div>
+   <label for="e">Email</label><input id="e" name="email" type="email">
+   <label for="a">Pickup address or city</label><input id="a" name="address" required>
+   <label for="t">What do you need?</label>
+   <select id="t" name="type">
+    <option>Scrap metal pickup</option>
+    <option>Abandoned vehicle</option>
+    <option>Titled vehicle</option>
+    <option>Vehicle — any condition</option>
+    <option>REO / zoning property clean-up</option>
+    <option>Business contract / regular pickup</option>
+    <option>Something else</option>
+   </select>
+   <label for="d">Details</label><textarea id="d" name="details" placeholder="What is it, how much, and where is it?"></textarea>
+   <button class="btn" type="submit">Request My Quote</button>
+  </form>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <div>&copy; 2026 StrongHouse Metals and Auto Salvage. Metal recycling and auto salvage.</div>
+  <div><a href="tel:+15054519011">505-451-9011</a> &middot; <a href="mailto:stronghouseco777@gmail.com">stronghouseco777@gmail.com</a></div>
+ </div>
+</footer>
+
+<a class="callbar" href="tel:+15054519011">&#9742; TAP TO CALL</a>
+
+</body>
+</html>
